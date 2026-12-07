@@ -1,0 +1,60 @@
+/* ==========================================================================
+   Mini Lengdon Hotel & Fast Food — Design Tokens
+   ========================================================================== */
+
+:root {
+  /* Surfaces */
+  --bg-page: #faf4ea;
+  --bg-surface: #ffffff;
+  --bg-tint: #f2e6d4;
+  --bg-roast: #241a15;
+  --bg-roast-soft: #342620;
+
+  /* Ink */
+  --brand-ink: #241a15;
+  --text-body: #58463c;
+  --text-muted: #8a7466;
+  --text-on-dark: #faf4ea;
+  --text-on-dark-muted: rgba(250, 244, 234, 0.72);
+
+  /* Accents */
+  --accent-terracotta: #b4341f;
+  --accent-terracotta-hover: #8f2616;
+  --accent-turmeric: #e0a023;
+  --accent-herb: #2f6b4f;
+
+  /* Dietary marks */
+  --veg-green: #15803d;
+  --nonveg-red: #b91c1c;
+
+  /* Borders */
+  --border-warm: #e7dac6;
+  --border-strong: #cdb99d;
+  --border-on-dark: rgba(250, 244, 234, 0.16);
+
+  /* Typography */
+  --font-display: "Bricolage Grotesque", "Poppins", system-ui, sans-serif;
+  --font-sans: "Instrument Sans", "Hind", system-ui, -apple-system, "Segoe UI", sans-serif;
+
+  /* Radii */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --radius-pill: 999px;
+
+  /* Shadows */
+  --shadow-card: 0 2px 10px -4px rgba(36, 26, 21, 0.1);
+  --shadow-lift: 0 16px 34px -14px rgba(36, 26, 21, 0.26);
+  --shadow-hero: 0 28px 60px -22px rgba(36, 26, 21, 0.34);
+  --shadow-tray: 0 -8px 32px -8px rgba(36, 26, 21, 0.3);
+
+  /* Layout */
+  --container-max: 1180px;
+  --header-height: 76px;
+  --space-section: clamp(3.5rem, 6.5vw, 6rem);
+
+  /* Motion */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --duration-fast: 160ms;
+  --duration-base: 260ms;
+}
