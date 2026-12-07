@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mini Lengdon Hotel &amp; Fast Food — Fresh Meals in Assam</title>
+    <meta
+      name="description"
+      content="Fresh meals, fast food and quick bites at Rawomari Gaon, Assam 786007. Open daily 9 AM – 11 PM."
+    />
+    <meta property="og:title" content="Mini Lengdon Hotel &amp; Fast Food" />
+    <meta
+      property="og:description"
+      content="Fresh meals, fast food and quick bites in Assam. Order on WhatsApp."
+    />
+    <meta property="og:type" content="website" />
+    <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Instrument+Sans:wght@400;500;600;700&display=swap"
+    />
+    <link rel="stylesheet" href="./css/tokens.css" />
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Sticky Header -->
+    <header class="site-header">
+      <div class="container header-inner">
+        <a href="#top" class="brand-link" aria-label="Mini Lengdon home">
+          <span class="brand-mark" aria-hidden="true">ML</span>
+          <span class="brand-text">
+            <span class="brand-title">Mini Lengdon</span>
+            <span class="brand-subtitle">Hotel &amp; Fast Food</span>
+          </span>
+        </a>
+
+        <nav class="desktop-nav" aria-label="Main navigation">
+          <a class="nav-link is-active" href="#top">Home</a>
+          <a class="nav-link" href="#menu">Menu</a>
+          <a class="nav-link" href="#photos">Gallery</a>
+          <a class="nav-link" href="#visit">Visit Us</a>
+        </nav>
+
+        <div class="header-actions">
+          <span id="hours-status-pill" class="hours-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span class="status-label">Open Daily · 9 AM – 11 PM</span>
+          </span>
+
+          <a
+            href="tel:+910000000000"
+            class="btn btn-secondary btn-icon"
+            aria-label="Call Mini Lengdon"
+            title="Call +91 00000 00000"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+            </svg>
+          </a>
+
+          <a
+            href="https://wa.me/910000000000?text=Hi%20Mini%20Lengdon!%20I'd%20like%20to%20place%20an%20order%3A%0A-%20"
+            target="_blank"
+            rel="noreferrer"
+            class="btn btn-primary header-wa-btn"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+            </svg>
+            <span>Order on WhatsApp<span id="header-wa-badge"></span></span>
+          </a>
+
+          <button
+            id="nav-toggle"
+            type="button"
+            class="btn btn-secondary btn-icon nav-toggle"
+            aria-label="Open navigation"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+          >
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="4" y1="6" x2="20" y2="6" />
+              <line x1="4" y1="12" x2="20" y2="12" />
+              <line x1="4" y1="18" x2="20" y2="18" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Navigation Drawer -->
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+        <div class="mobile-nav-grid">
+          <a class="mobile-nav-link" href="#top">Home</a>
+          <a class="mobile-nav-link" href="#menu">Menu</a>
+          <a class="mobile-nav-link" href="#photos">Gallery</a>
+          <a class="mobile-nav-link" href="#visit">Visit Us</a>
+        </div>
+        <div class="mobile-nav-meta">
+          <span>Open daily: 9:00 AM – 11:00 PM</span>
+          <span>Rawomari Gaon, Assam</span>
+        </div>
+        <a
+          href="https://wa.me/910000000000?text=Hi%20Mini%20Lengdon!%20I'd%20like%20to%20place%20an%20order%3A%0A-%20"
+          target="_blank"
+          rel="noreferrer"
+          class="btn btn-primary"
+          style="width: 100%"
+        >
+          Order on WhatsApp
+        </a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Section -->
+      <section id="top" class="hero-section">
+        <div class="container hero-grid">
+          <div class="hero-copy">
+            <span class="eyebrow">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>
+              Rawomari Gaon · Barbaruah Rd, Assam
+            </span>
+
+            <h1 class="hero-title">
+              Fresh Meals &amp; Quick Bites, <em>Made with Love.</em>
+            </h1>
+
+            <p class="hero-lead">
+              Enjoy delicious meals, fresh snacks and your favourite fast food at Mini Lengdon
+              Hotel &amp; Fast Food.
+            </p>
+
+            <div class="hero-ctas">
+              <a
+                href="https://wa.me/910000000000?text=Hi%20Mini%20Lengdon!%20I'd%20like%20to%20place%20an%20order%3A%0A-%20"
+                target="_blank"
+                rel="noreferrer"
+                class="btn btn-primary"
+              >
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+                Order on WhatsApp
+              </a>
+              <a href="#menu" class="btn btn-secondary">Explore Menu</a>
+              <a
+                href="https://www.google.com/maps/dir/?api=1&destination=Sessa%20T.E%2C%2014%2F153%2C%20Barbaruah%20Rd%2C%20Orr%20Grant%2C%20Rawomari%20Gaon%2C%20Assam%20786007"
+                target="_blank"
+                rel="noreferrer"
+                class="btn btn-ghost"
+              >
+                Get Directions
+              </a>
+            </div>
+
+            <div class="hero-facts">
+              <div class="fact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <circle cx="12" cy="12" r="10" />
+                  <polyline points="12 6 12 12 16 14" />
+                </svg>
+                <div>
+                  <strong>Open Daily</strong>
+                  9:00 AM – 11:00 PM
+                </div>
+              </div>
+              <div class="fact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2" />
+                  <path d="M7 2v20" />
+                  <path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7" />
+                </svg>
+                <div>
+                  <strong>Thalis &amp; Fast Food</strong>
+                  ₹20 chai to ₹200 thalis
+                </div>
+              </div>
+              <div class="fact-item">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <div>
+                  <strong>Sessa T.E, 14/153</strong>
+                  Orr Grant, Assam 786007
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="hero-visual">
+            <figure class="hero-frame">
+              <img
+                src="./assets/hero-food.jpg"
+                alt="A freshly prepared spread of thali, steamed momos, samosa and chai"
+                width="1280"
+                height="960"
+                fetchpriority="high"
+              />
+              <figcaption class="hero-caption-strip">
+                <span>Thalis, steamed momos, crisp samosa &amp; Assam chai</span>
+                <span class="hero-caption-tag">Freshly Prepared</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Kitchen Story Band -->
+      <section class="story-band" aria-label="Kitchen highlights">
+        <div class="container story-grid">
+          <article class="story-card">
+            <div class="story-icon" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                focusable="false"
+              >
+                <path d="M12 20a8 8 0 1 0 0-16 8 8 0 0 0 0 16Z" />
+                <path d="M12 14a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z" />
+              </svg>
+            </div>
+            <div>
+              <span class="story-eyebrow">Meals</span>
+              <h3 class="story-title">Thalis</h3>
+              <p class="story-desc">
+                Veg, Assamese-style fish and chicken thalis, served with rice and sides.
+              </p>
+            </div>
+          </article>
+
+          <article class="story-card">
+            <div class="story-icon" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                focusable="false"
+              >
+                <path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.072-2.143-.224-4.054 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.153.433-2.294 1-3a2.5 2.5 0 0 0 2.5 2.5z" />
+              </svg>
+            </div>
+            <div>
+              <span class="story-eyebrow">Fast food</span>
+              <h3 class="story-title">Momos, rolls &amp; noodles</h3>
+              <p class="story-desc">
+                Steamed or fried momos, chicken paratha rolls, chowmein, samosas and fries.
+              </p>
+            </div>
+          </article>
+
+          <article class="story-card">
+            <div class="story-icon" aria-hidden="true">
+              <svg
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                focusable="false"
+              >
+                <path d="M17 8h1a4 4 0 1 1 0 8h-1" />
+                <path d="M3 8h14v9a4 4 0 0 1-4 4H7a4 4 0 0 1-4-4Z" />
+                <line x1="6" y1="2" x2="6" y2="4" />
+                <line x1="10" y1="2" x2="10" y2="4" />
+                <line x1="14" y1="2" x2="14" y2="4" />
+              </svg>
+            </div>
+            <div>
+              <span class="story-eyebrow">Drinks</span>
+              <h3 class="story-title">Chai &amp; cold drinks</h3>
+              <p class="story-desc">
+                Assam masala chai, lemon tea, sweet lassi and chilled soft drinks.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="menu" class="menu-section" aria-labelledby="menu-title">
+        <div class="container">
+          <div class="section-header-center">
+            <span class="eyebrow">Dine in or take away</span>
+            <h2 id="menu-title" class="section-heading">Our Menu</h2>
+            <p class="section-subtitle">
+              Tap <strong>+ Add</strong> on the dishes you want. Your order goes into a WhatsApp
+              message that you can send straight to us.
+            </p>
+          </div>
+
+          <div class="menu-controls">
+            <div id="category-tabs" class="tab-list" role="group" aria-label="Menu categories">
+              <button type="button" class="filter-pill is-active" data-category="all" aria-pressed="true">
+                All
+              </button>
+              <button type="button" class="filter-pill" data-category="fast-food" aria-pressed="false">
+                Fast Food &amp; Snacks
+              </button>
+              <button type="button" class="filter-pill" data-category="meals-combos" aria-pressed="false">
+                Meals &amp; Combos
+              </button>
+              <button type="button" class="filter-pill" data-category="beverages" aria-pressed="false">
+                Drinks
+              </button>
+            </div>
+
+            <div id="diet-filters" class="diet-filters" role="group" aria-label="Dietary preference">
+              <button type="button" class="filter-pill is-active" data-diet="all" aria-pressed="true">
+                All
+              </button>
+              <button type="button" class="filter-pill" data-diet="veg" aria-pressed="false">
+                <span class="diet-mark diet-mark--veg" aria-hidden="true"></span>
+                Veg
+              </button>
+              <button type="button" class="filter-pill" data-diet="nonveg" aria-pressed="false">
+                <span class="diet-mark diet-mark--nonveg" aria-hidden="true"></span>
+                Non-Veg
+              </button>
+            </div>
+          </div>
+
+          <div
+            id="menu-groups"
+            class="menu-groups"
+            aria-live="polite"
+            aria-label="Menu items"
+          ></div>
+
+          <p class="menu-disclaimer">Prices may change without notice.</p>
+        </div>
+      </section>
+
+      <section id="photos" class="gallery-section" aria-labelledby="gallery-title">
+        <div class="container">
+          <div class="gallery-header">
+            <div>
+              <h2 id="gallery-title" class="section-heading">Photos</h2>
+            </div>
+            <p class="section-subtitle" style="margin-top: 0">
+              Tap a photo to see it larger.
+            </p>
+          </div>
+
+          <div class="gallery-bento">
+            <figure class="gallery-tile gallery-tile--featured">
+              <button
+                type="button"
+                class="gallery-trigger"
+                data-gallery-index="0"
+                aria-label="View photo: Dining area"
+              >
+                <img
+                  src="./assets/gallery-dining.jpg"
+                  alt="Tables in the dining area"
+                  width="816"
+                  height="816"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption class="gallery-caption">
+                  <strong>Dining area</strong>
+                  <span>Barbaruah Rd</span>
+                </figcaption>
+              </button>
+            </figure>
+
+            <figure class="gallery-tile">
+              <button
+                type="button"
+                class="gallery-trigger"
+                data-gallery-index="1"
+                aria-label="View photo: Steamed momos"
+              >
+                <img
+                  src="./assets/gallery-momos.jpg"
+                  alt="A plate of steamed momos with red chutney"
+                  width="816"
+                  height="816"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption class="gallery-caption">
+                  <strong>Steamed momos</strong>
+                  <span>With red chutney</span>
+                </figcaption>
+              </button>
+            </figure>
+
+            <figure class="gallery-tile">
+              <button
+                type="button"
+                class="gallery-trigger"
+                data-gallery-index="2"
+                aria-label="View photo: Fish thali"
+              >
+                <img
+                  src="./assets/gallery-thali.jpg"
+                  alt="Fish thali with rice, dal, greens and fish curry"
+                  width="816"
+                  height="816"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption class="gallery-caption">
+                  <strong>Fish thali</strong>
+                  <span>Rice, dal, greens and fish curry</span>
+                </figcaption>
+              </button>
+            </figure>
+
+            <figure class="gallery-tile gallery-tile--wide">
+              <button
+                type="button"
+                class="gallery-trigger"
+                data-gallery-index="3"
+                aria-label="View photo: Chai, rolls and fries"
+              >
+                <img
+                  src="./assets/gallery-snacks.jpg"
+                  alt="Chai with a roll and fries"
+                  width="816"
+                  height="816"
+                  loading="lazy"
+                  decoding="async"
+                />
+                <figcaption class="gallery-caption">
+                  <strong>Chai, rolls &amp; fries</strong>
+                  <span>Evening snacks</span>
+                </figcaption>
+              </button>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <section id="visit" class="visit-section" aria-labelledby="visit-title">
+        <div class="container visit-grid">
+          <div>
+            <span class="eyebrow">Barbaruah Rd, Rawomari Gaon</span>
+            <h2 id="visit-title" class="section-heading">How to Find Us</h2>
+            <p class="section-subtitle">
+              Use the map for directions, or call ahead if you want your takeaway ready when you arrive.
+            </p>
+
+            <div class="visit-details">
+              <div class="info-row">
+                <div class="info-row-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    focusable="false"
+                  >
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="info-label">Address</div>
+                  <address class="info-value">
+                    Sessa T.E, 14/153, Barbaruah Rd, Orr Grant, Rawomari Gaon, Assam 786007
+                  </address>
+                  <div class="copy-row">
+                    <button id="copy-address-btn" type="button" class="btn btn-secondary btn-sm">
+                      Copy Address
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <div class="info-row-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    focusable="false"
+                  >
+                    <circle cx="12" cy="12" r="10" />
+                    <polyline points="12 6 12 12 16 14" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="info-label">Opening Hours</div>
+                  <p class="info-value">Every day, 9 AM to 11 PM</p>
+                </div>
+              </div>
+
+              <div class="info-row">
+                <div class="info-row-icon" aria-hidden="true">
+                  <svg
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    focusable="false"
+                  >
+                    <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                  </svg>
+                </div>
+                <div>
+                  <div class="info-label">Phone</div>
+                  <p class="info-value">
+                    <a href="tel:+910000000000">+91 00000 00000</a>
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="visit-actions" aria-label="Contact actions">
+              <a
+                href="https://wa.me/910000000000?text=Hi%20Mini%20Lengdon!%20I'd%20like%20to%20place%20an%20order%3A%0A-%20"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+              >
+                Order on WhatsApp
+              </a>
+              <a href="tel:+910000000000" class="btn btn-secondary">Call Now</a>
+            </div>
+          </div>
+
+          <div class="map-card">
+            <div class="map-viewport">
+              <div class="map-fallback">
+                <div class="map-fallback-pin" aria-hidden="true">
+                  <svg
+                    width="24"
+                    height="24"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="2"
+                    focusable="false"
+                  >
+                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                    <circle cx="12" cy="10" r="3" />
+                  </svg>
+                </div>
+                <h3>Mini Lengdon Hotel &amp; Fast Food</h3>
+                <p>Sessa T.E, 14/153, Barbaruah Rd, Orr Grant, Rawomari Gaon, Assam 786007</p>
+                <a
+                  href="https://www.google.com/maps/dir/?api=1&destination=Sessa%20T.E%2C%2014%2F153%2C%20Barbaruah%20Rd%2C%20Orr%20Grant%2C%20Rawomari%20Gaon%2C%20Assam%20786007"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-primary btn-sm"
+                  style="margin-top: 0.4rem"
+                >
+                  Open in Google Maps
+                </a>
+              </div>
+
+              <iframe
+                class="map-iframe"
+                title="Map showing Mini Lengdon Hotel &amp; Fast Food"
+                src="https://www.google.com/maps?q=Sessa%20T.E%2C%2014%2F153%2C%20Barbaruah%20Rd%2C%20Orr%20Grant%2C%20Rawomari%20Gaon%2C%20Assam%20786007&output=embed"
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+
+            <div class="map-bar">
+              <span>Barbaruah Rd, Rawomari Gaon, Assam 786007</span>
+              <a
+                href="https://www.google.com/maps/dir/?api=1&destination=Sessa%20T.E%2C%2014%2F153%2C%20Barbaruah%20Rd%2C%20Orr%20Grant%2C%20Rawomari%20Gaon%2C%20Assam%20786007"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-secondary btn-sm"
+              >
+                Directions ↗
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div>
+            <a href="#top" class="footer-brand" aria-label="Mini Lengdon home">
+              <span class="brand-mark" aria-hidden="true">ML</span>
+              <span class="footer-brand-name">MINI LENGDON HOTEL &amp; FAST FOOD</span>
+            </a>
+            <p class="footer-lead">
+              Thalis, momos, rolls and Assam chai on Barbaruah Road, Rawomari Gaon.
+            </p>
+          </div>
+
+          <div>
+            <h2 class="footer-heading">Pages</h2>
+            <nav class="footer-nav" aria-label="Footer navigation">
+              <a class="footer-link" href="#top">Home</a>
+              <a class="footer-link" href="#menu">Menu</a>
+              <a class="footer-link" href="#photos">Photos</a>
+              <a class="footer-link" href="#visit">Find Us</a>
+            </nav>
+          </div>
+
+          <div>
+            <h2 class="footer-heading">Contact</h2>
+            <address class="footer-contact-text">
+              Sessa T.E, 14/153, Barbaruah Rd, Orr Grant, Rawomari Gaon, Assam 786007
+            </address>
+            <p class="footer-contact-text">Open every day, 9 AM to 11 PM</p>
+            <a class="footer-link" href="tel:+910000000000">+91 00000 00000</a>
+            <br />
+            <a
+              class="footer-link"
+              href="https://wa.me/910000000000?text=Hi%20Mini%20Lengdon!%20I'd%20like%20to%20place%20an%20order%3A%0A-%20"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              Order on WhatsApp ↗
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <p style="margin: 0">© 2026 Mini Lengdon Hotel &amp; Fast Food</p>
+          <p style="margin: 0">Rawomari Gaon, Assam</p>
+        </div>
+      </div>
+    </footer>
+
+    <aside
+      id="order-tray"
+      class="order-tray"
+      aria-label="Your order"
+      aria-live="polite"
+      hidden
+    >
+      <div class="order-tray-summary">
+        <div id="tray-count" class="order-tray-count">0 items selected</div>
+        <div id="tray-total" class="order-tray-total">Subtotal ₹0</div>
+      </div>
+      <div class="order-tray-actions">
+        <button id="tray-clear-btn" type="button" class="btn btn-ghost btn-sm" style="color: #fbf6ee">
+          Clear
+        </button>
+        <button id="tray-review-btn" type="button" class="btn btn-primary btn-sm">
+          Review Order
+        </button>
+      </div>
+    </aside>
+
+    <div class="mobile-bar" role="region" aria-label="Quick actions">
+      <a href="tel:+910000000000" class="btn btn-secondary">Call</a>
+      <a
+        href="https://www.google.com/maps/dir/?api=1&destination=Sessa%20T.E%2C%2014%2F153%2C%20Barbaruah%20Rd%2C%20Orr%20Grant%2C%20Rawomari%20Gaon%2C%20Assam%20786007"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-secondary"
+      >
+        Directions
+      </a>
+      <a
+        id="mobile-wa-btn"
+        href="https://wa.me/910000000000?text=Hi%20Mini%20Lengdon!%20I'd%20like%20to%20place%20an%20order%3A%0A-%20"
+        target="_blank"
+        rel="noopener noreferrer"
+        class="btn btn-primary"
+      >
+        <span id="mobile-wa-label">WhatsApp</span>
+      </a>
+    </div>
+
+    <div
+      id="order-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="order-modal-title"
+      hidden
+    >
+      <div class="modal-panel">
+        <div class="modal-header">
+          <h3 id="order-modal-title" class="modal-title">Your Order</h3>
+          <button
+            id="modal-close-btn"
+            type="button"
+            class="btn btn-secondary btn-icon"
+            aria-label="Close order summary"
+          >
+            ✕
+          </button>
+        </div>
+
+        <div class="modal-body">
+          <ul id="modal-order-list" class="order-list" aria-label="Items in your order"></ul>
+          <div class="order-mode-group" role="group" aria-label="Order type">
+            <button type="button" class="order-mode-btn is-active" data-order-mode="Dine-in">
+              Dine-in
+            </button>
+            <button type="button" class="order-mode-btn" data-order-mode="Takeaway">
+              Takeaway
+            </button>
+          </div>
+        </div>
+
+        <div class="modal-footer">
+          <div class="order-subtotal-row">
+            <span>Estimated total</span>
+            <span id="modal-subtotal">₹0</span>
+          </div>
+          <a
+            id="modal-send-whatsapp"
+            href="https://wa.me/910000000000"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary"
+            style="width: 100%"
+          >
+            Send Order on WhatsApp
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="lightbox-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="lightbox-caption"
+      hidden
+    >
+      <div class="lightbox-panel">
+        <img id="lightbox-img" src="./assets/gallery-dining.jpg" alt="" decoding="async" />
+        <div class="lightbox-bar">
+          <span id="lightbox-caption" style="font-size: 0.9rem; font-weight: 600"></span>
+          <div style="display: flex; gap: 0.45rem; flex-shrink: 0">
+            <button
+              id="lightbox-prev-btn"
+              type="button"
+              class="btn btn-secondary btn-sm"
+              aria-label="Previous photo"
+            >
+              ←
+            </button>
+            <button
+              id="lightbox-next-btn"
+              type="button"
+              class="btn btn-secondary btn-sm"
+              aria-label="Next photo"
+            >
+              →
+            </button>
+            <button id="lightbox-close-btn" type="button" class="btn btn-primary btn-sm">
+              Close
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script defer src="./js/data.js"></script>
+    <script defer src="./js/main.js"></script>
+  </body>
+</html>
